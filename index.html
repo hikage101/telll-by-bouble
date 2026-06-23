@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tell by bubble</title>
+    <link rel="stylesheet" href="botun.css">
+    <link rel="stylesheet" href="song&circle.css">
+</head>
+
+<body class="vol-low">
+    <div id="loading-overlay">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <p id="loading-text">Now Loading…</p>
+        </div>
+    </div>
+
+    <div id="lylic-container"></div>
+    <div id="media" style="display: none;"></div>  
+
+    <div id="ui-bottom-left">
+        <div class="controll-panel">
+            <button id="volume-btn">
+                <img id="volume-img" src="音量大.png" alt="音量調節">
+            </button>
+            <button id="play-btn">
+                <img id="play-img" src="再生.png" alt="再生ボタン">
+            </button>
+        </div>
+    </div>
+
+    <div id="ui-bottom-right">
+        <footer id="credit-footer">
+            <p id="song-info">Song data loading…</p>
+            <p class="api-credit">
+                Supported by <a href="https://textalive.jp/" target="_blank">TextAlive APP API</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/textalive-app-api/dist/index.js"></script>
+    <script src="song&circle.js"></script>
+    
+    <script src="botunnya.js?v=100"></script>
+</body>
+</html>
